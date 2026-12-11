@@ -10,6 +10,10 @@ Single endpoints that unify access to multiple AI providers.
 - **[DeepRelay](https://deeprelay.ai)** — Inference relay for frontier open models (DeepSeek, GLM, Kimi): chat, image & video on one flat subscription.
 - **[Token Harbor](https://tokenharbor.ai)** — One OpenAI-compatible API for GPT, Claude, Gemini, DeepSeek and more: encrypted keys, automatic failover, per-token pricing, free tier.
 
+## Curated lists of free APIs
+
+- **[Awesome Free AI APIs](https://github.com/RitOnchain/awesome-free-ai-apis)** — Hand-verified curated list (~820★) of free AI APIs: 89 providers (32 permanent free tiers, 29 with renewing credits, 28 one-time trials; 82 need no credit card) and 458 free model routes, with a page per provider giving limits, sign-up friction, base URLs, model IDs and curl/Python snippets. Setup guides for Claude Code, Cursor, Codex and OpenCode, failover examples, local runners, and a changelog plus "graveyard" of free tiers that ended. Excludes resellers of closed models. Code MIT, content CC BY 4.0.
+
 ## Local & self-hosted model apps
 
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** — MIT-licensed, local-first all-in-one AI app by Mintplex Labs: chat with your documents (built-in RAG), no-code agents and MCP support, using local models (Ollama, LM Studio, built-in runner) or any cloud provider. Desktop app for macOS/Windows/Linux, or self-host via Docker. Site: [anythingllm.com](https://anythingllm.com/). Install: `brew install --cask anythingllm`.
