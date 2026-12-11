@@ -1,6 +1,6 @@
 # AI Gateways & Provider Consolidation
 
-**Last Updated:** 2026-11-13
+**Last Updated:** 2026-12-11
 
 Single endpoints that unify access to multiple AI providers.
 
@@ -14,3 +14,4 @@ Single endpoints that unify access to multiple AI providers.
 
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** — MIT-licensed, local-first all-in-one AI app by Mintplex Labs: chat with your documents (built-in RAG), no-code agents and MCP support, using local models (Ollama, LM Studio, built-in runner) or any cloud provider. Desktop app for macOS/Windows/Linux, or self-host via Docker. Site: [anythingllm.com](https://anythingllm.com/). Install: `brew install --cask anythingllm`.
 - **[Open WebUI](https://github.com/open-webui/open-webui)** — Self-hosted, offline-capable ChatGPT-style web UI (~158k★) for Ollama and any OpenAI-compatible API: built-in RAG over documents, web search, tools/functions and MCP, pipelines, multi-user with RBAC. Site: [openwebui.com](https://openwebui.com). Docs: [docs.openwebui.com](https://docs.openwebui.com). Install: `pip install open-webui && open-webui serve` (or Docker: `ghcr.io/open-webui/open-webui:main`).
+- **[Strata](https://github.com/Niko1221/Strata)** — MIT local AI app and inference engine (~60k★) that runs large open models (Qwen MoE models, Tencent Hy4-Flash, Inkling 2 Mini) on consumer hardware by keeping the most-used experts on the GPU, the rest in RAM for the CPU, and big lookup tables on the SSD. Desktop app (chat, files, live preview) and terminal app for Windows, Linux and Apple Silicon Macs; NVIDIA, AMD, Intel Arc and Apple GPUs. Serves OpenAI- and Anthropic-compatible APIs for Claude Code, Codex CLI, OpenCode, Hermes Agent and others (`strata connect`). No account or telemetry. Install (Linux/Mac terminal): `curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh`. Windows PowerShell: `irm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex`. Windows desktop app: `winget install Niko1221.Strata`. Then `strata launch`.
