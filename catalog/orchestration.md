@@ -1,6 +1,6 @@
 # AI Agent Orchestration & Routing
 
-**Last Updated:** 2026-12-01
+**Last Updated:** 2026-12-11
 
 Tools for coordinating, routing, and running AI coding agents.
 
@@ -11,6 +11,7 @@ Tools for coordinating, routing, and running AI coding agents.
 - **[Spec Kit](https://github.com/github/spec-kit)** — GitHub’s open-source toolkit for Spec-Driven Development (and bug-fix / idea-assessment processes) with coding agents: templates, extensions, presets, workflows. Docs: [github.github.io/spec-kit](https://github.github.io/spec-kit/). Install: `uv tool install specify-cli` then `specify init <project> --integration <agent>`.
 - **[The Agency (agency-agents)](https://github.com/msitarzewski/agency-agents)** — Large roster of specialized AI agent personalities (engineering, design, marketing, security, etc.) with workflows and deliverables. Install via desktop app ([agencyagents.app](https://agencyagents.app)) or `./scripts/install.sh` into Claude Code, Cursor, Codex, Gemini, and more.
 - **[herdr](https://github.com/herdrdev/herdr)** — Terminal runtime/multiplexer for coding agents: detachable sessions, multi-machine panes, working/blocked/idle status, agent-native CLI/socket API. Site: [herdr.dev](https://herdr.dev). Homebrew: `brew install herdr`.
+- **[Agent Deck](https://github.com/asheshgoplani/agent-deck)** — Open-source (MIT, Go) terminal session manager for AI coding agents: runs Claude Code, Codex, Gemini CLI, Antigravity CLI, OpenCode and more in one tmux-backed TUI and shows which are working, waiting, or done. Groups, MCP/skills managers, git worktrees, Docker sandbox, cost and usage dashboard, remote machines and a web UI; an assistant can connect to it (read-only at first). macOS, Linux and Windows (WSL). Install: `brew install agent-deck` or `curl -fsSL https://raw.githubusercontent.com/asheshgoplani/agent-deck/main/install.sh | bash`.
 - **[CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — Make any software agent-native via generated CLIs (hub of community harnesses for CAD, office apps, editors, etc.). Hub: [clianything.cc](https://clianything.cc/) / [hkuds.github.io/CLI-Anything](https://hkuds.github.io/CLI-Anything/). Install hub: `pip install cli-anything-hub` then `cli-hub install <name>`.
 - **[Orca](https://github.com/stablyai/orca)** — Orchestrator for fleets of coding agents (Claude Code, Codex, OpenCode, Pi, …): parallel git worktrees, desktop + mobile companion, remote runtime. Use your own subscriptions. Site: [orca.dev](https://orca.dev) / [onorca.dev](https://onorca.dev).
 - **[T3 Code](https://github.com/pingdotgg/t3code)** — Open-source control surface for the coding agents on your machine (Claude Code, Codex, Cursor CLI, Grok Build, OpenCode, Antigravity, fx) using your own subscriptions. Local web app, Electron desktop app, and iOS/Android apps for remote control. Site: [t3.codes](https://t3.codes). Install: `curl -fsSL https://t3.codes/install.sh | sh`, then run `t3` (or try once with `npx t3@latest`). Desktop: `brew install --cask t3-code` / `winget install T3Tools.T3Code`.
