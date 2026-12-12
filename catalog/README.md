@@ -1,6 +1,6 @@
 # Catalog
 
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 
 Curated public AI tools, skills, plugins, and resources, grouped by category. Each file is a short list of links with one-line descriptions (install notes when useful).
 
