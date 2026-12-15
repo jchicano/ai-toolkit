@@ -1,6 +1,6 @@
 # AI Gateways & Provider Consolidation
 
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-15
 
 Single endpoints that unify access to multiple AI providers.
 
@@ -9,6 +9,7 @@ Single endpoints that unify access to multiple AI providers.
 - **[Free Claude Code (FCC)](https://github.com/Alishahryar1/free-claude-code)** — Independent AGPL-3.0 router that points 12 coding harnesses (Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, Antigravity CLI, VS Code Chat) at 61 providers (free, paid, subscription, or local), with ~1.3B+ free tokens/month, retries, and fallbacks. Not affiliated with Anthropic; follows provider TOS. Install (macOS/Linux): `curl -fsSL "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh" | sh`. Windows PowerShell: `& ([scriptblock]::Create((irm "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.ps1")))`.
 - **[DeepRelay](https://deeprelay.ai)** — Inference relay for frontier open models (DeepSeek, GLM, Kimi): chat, image & video on one flat subscription.
 - **[Token Harbor](https://tokenharbor.ai)** — One OpenAI-compatible API for GPT, Claude, Gemini, DeepSeek and more: encrypted keys, automatic failover, per-token pricing, free tier.
+- **[LiteLLM](https://www.litellm.ai/)** — Open-source Python SDK and self-hostable AI gateway (proxy server) by BerriAI that calls 100+ LLM providers (OpenAI, Anthropic, Gemini, Bedrock, Azure, Ollama and more) through one OpenAI-compatible API, with virtual keys, per-team spend tracking and budgets, rate limits, load balancing, fallbacks, caching and logging. Repo: [BerriAI/litellm](https://github.com/BerriAI/litellm). Docs: [docs.litellm.ai](https://docs.litellm.ai). Install: `pip install 'litellm[proxy]'` (or Docker).
 
 ## Curated lists of free APIs
 
