@@ -1,12 +1,10 @@
 # Frontend & Design Tools
 
-**Last Updated:** 2026-11-24
+**Last Updated:** 2026-12-15
 
 Design systems, UI generators, and design-focused resources for AI agents.
 
 ## Tools
-- **[Anime.js](https://animejs.com/)** — JavaScript animation engine ([juliangarnier/anime](https://github.com/juliangarnier/anime)). Lightweight API for timeline, stagger, SVG, and CSS-driven motion in the browser.
-- **[Motion](https://motion.dev/)** — Production animation library for React, JavaScript, and Vue (formerly Framer Motion): layout, scroll, gestures, springs, 3D. Free and open source; agent-friendly docs/examples via Motion AI. Install: `npm install motion` (optional: `npx motion-ai`).
 - **[claude-webkit](https://github.com/hainrixz/claude-webkit)** — Automated landing page builder. No-code website generator with 21 bundled skills, professional design output, and Vercel deployment.
 - **[HTML Anything](https://github.com/nexu-io/html-anything)** — Agentic HTML editor: local coding-agent CLI writes ship-ready HTML (75 skills × 9 surfaces: magazine, deck, poster, XHS/tweet, prototype, data report, Hyperframes). Sandboxed preview; export WeChat/X/Zhihu/HTML/PNG. No API key. Site: [open-design.ai/html-anything](https://open-design.ai/html-anything/). Run: `pnpm install` then `pnpm -F @html-anything/next dev`.
 - **[MotionSites](https://motionsites.ai/)** — Library of AI website prompts and motion/3D landing-page inspiration for Lovable, Bolt, Cursor, and Claude. Free Claude skill: [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill) (`/plugin marketplace add Motionsites-AI/claude-skill` then `/plugin install motionsites-web-builder@motionsites`).
@@ -38,3 +36,31 @@ These are installed in the Claude Code harness; see [claude-code/skills.md](../c
 - **[Animate UI](https://github.com/imskyleen/animate-ui)** — Fully animated open-source component distribution (React, TypeScript, Tailwind, Motion, shadcn CLI) for Radix/Base UI/React Aria. Site: [animate-ui.com](https://animate-ui.com). Example: `npx @animate-ui/cli@latest animate all`.
 - **[Uiverse Galaxy](https://github.com/uiverse-io/galaxy)** — Large community open-source UI library (CSS or Tailwind); browse and copy free elements. Site: [uiverse.io](https://uiverse.io).
 - **[ForgeUI](https://github.com/AmanShakya0018/forgeui)** — Animation-first React component library (shadcn/ui + Framer Motion) for interactive UI. Site: [forgeui.in](https://forgeui.in).
+- **[affectUI](https://www.affectui.com)** — React 19 component library for AI products (agent runs, tool calls, traces, handoffs, approvals, chat) plus general inputs, menus, charts and motion. Each item is one self-contained `.tsx` file (no Tailwind or animation library); 75 free items, some Pro. MCP server and `llms.txt` for Claude Code, Cursor and Codex. Repo: [flohoeller/affectui](https://github.com/flohoeller/affectui). Example: `npx shadcn@latest add https://www.affectui.com/r/reaction-bar.json`.
+
+## Animation & motion libraries
+General animation and graphics libraries for the web and programmatic video, useful when coding agents build animated frontends, motion graphics, or video.
+
+### Animation engines
+- **[Anime.js](https://animejs.com/)** — JavaScript animation engine ([juliangarnier/anime](https://github.com/juliangarnier/anime)). Lightweight API for timeline, stagger, SVG, and CSS-driven motion in the browser.
+- **[Motion](https://motion.dev/)** — Production animation library for React, JavaScript, and Vue (formerly Framer Motion): layout, scroll, gestures, springs, 3D. Free and open source; agent-friendly docs/examples via Motion AI. Install: `npm install motion` (optional: `npx motion-ai`).
+
+### Canvas & 2D graphics
+- **[Konva](https://konvajs.org/)** — HTML5 Canvas 2D framework for interactive graphics: scene graph with per-shape events, drag and drop, transforms, animations, and export. Used for design editors, whiteboards, and diagrams; React, Vue, Svelte, and Angular bindings. Repo: [konvajs/konva](https://github.com/konvajs/konva). Install: `npm install konva`.
+- **[Two.js](https://two.js.org/)** — Renderer-agnostic 2D drawing API: the same code renders to WebGL, Canvas 2D, or SVG. Repo: [jonobr1/two.js](https://github.com/jonobr1/two.js). Install: `npm install two.js`.
+
+### 3D
+- **[LUME](https://lume.io)** — Toolkit of HTML custom elements (`<lume-scene>`, `<lume-box>`, …) for rich, interactive 2D and 3D experiences powered by CSS3D, WebGL, or both. Repo: [lume/lume](https://github.com/lume/lume). Install: `npm install lume`.
+
+### Tweening
+- **[Shifty](https://jeremyckahn.github.io/shifty/doc/)** — Lightweight, fast tweening engine for TypeScript, meant to be wrapped by higher-level tools: playback control, lifecycle hooks, and Promise/`async` support. Repo: [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty). Install: `npm install shifty`.
+- **[Ola](https://github.com/franciscop/ola)** — Smooth animation library that interpolates numbers, objects, or arrays of numbers in real time toward changing targets (good for following the pointer or live data). Install: `npm install ola`.
+
+### Video & programmatic animation
+- **[Motion Canvas](https://motion-canvas.io/)** — TypeScript library that programs animations with generators, plus an editor with real-time preview. Built for informative vector animations synced to voice-overs. Repo: [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas). Create a project: `npm init @motion-canvas@latest`.
+- **[Manim Community](https://www.manim.community/)** — Community-maintained Python engine for programmatic explanatory math animations, as in 3Blue1Brown videos. Repo: [ManimCommunity/manim](https://github.com/ManimCommunity/manim). Install: `pip install manim` (needs extra system dependencies; see docs).
+- **[Remotion Agent Skills](https://www.remotion.dev/docs/agents/skills)** — Official Agent Skills from Remotion with best practices for building videos in React: project creation, markup, Studio, rendering, maps, captions, upgrades, and docs lookup. For Claude Code, Codex, OpenCode, and other agents. Repo: [remotion-dev/skills](https://github.com/remotion-dev/skills). Install: `npx remotion skills add` (or `npx skills add remotion-dev/skills` if Remotion isn't installed).
+
+### Animation assets
+- **[Lottie Web](https://lottie.airbnb.tech/)** — Airbnb's player that renders Adobe After Effects animations exported as JSON (Bodymovin) natively on the web, with SVG, canvas, and HTML renderers. Repo: [airbnb/lottie-web](https://github.com/airbnb/lottie-web). Install: `npm install lottie-web`.
+- **[gifenc](https://github.com/mattdesl/gifenc)** — Fast, lightweight pure-JavaScript GIF encoder for browser and Node.js, with built-in color quantization and palette mapping; best for flat vector-style graphics. Install: `npm install gifenc`.
