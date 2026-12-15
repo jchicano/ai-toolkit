@@ -1,6 +1,6 @@
 # AI Agent Orchestration & Routing
 
-**Last Updated:** 2026-12-14
+**Last Updated:** 2026-12-15
 
 Tools for coordinating, routing, and running AI coding agents.
 
@@ -36,6 +36,7 @@ Tools for coordinating, routing, and running AI coding agents.
 
 - **[Cline](https://github.com/cline/cline)** — Autonomous coding agent as IDE extension, desktop app, CLI (`npm i -g cline`), or SDK. Site: [cline.bot](https://cline.bot). Docs: [docs.cline.bot](https://docs.cline.bot).
 - **[Pi](https://github.com/earendil-works/pi)** — Minimal, extensible coding-agent harness (unified LLM API, agent loop, TUI, CLI/SDK). Customize with extensions, skills, prompt templates, themes; share as Pi packages. Site: [pi.dev](https://pi.dev). Install: `curl -fsSL https://pi.dev/install.sh | sh` (or `npm i -g --ignore-scripts @earendil-works/pi-coding-agent`).
+- **[Gentle Shell](https://gentlemanprogramming.com/gentle-shell/)** — MIT Pi-native workspace (the npm package and repo are still named `gentle-pi`) for AI-assisted development by Gentleman Programming: turns Pi into "el Gentleman", an Organic Driven Development (ODD) harness with focused subagents (explorer, parallel writers, verifier), TDD evidence, native review, live tasks, Git diffs, persistent memory, and permission controls in one terminal interface; also a desktop app. Repo: [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell). Pi package: [pi.dev/packages/gentle-pi](https://pi.dev/packages/gentle-pi). Install (standalone, own home): `npm i -g gentle-pi` then `gentle-shell`. Inside an existing Pi: `pi install npm:gentle-pi`.
 - **[OpenCode](https://github.com/anomalyco/opencode)** — Open-source AI coding agent (TUI, desktop, IDE): multi-session, any provider via Models.dev, free models included. Site: [opencode.ai](https://opencode.ai). Install: `curl -fsSL https://opencode.ai/v2/install | bash` (or `brew install anomalyco/tap/opencode-v2` / `npm i -g @opencode/cli@latest`).
 - **[Command Code](https://commandcode.ai)** — Coding agent tuned for open models (tool-call repairs, token-efficient tools, taste learning). Alternative to Claude Code / Cursor / OpenCode / Copilot; also used as a model API by community providers. Site: [commandcode.ai](https://commandcode.ai).
 - **[Freebuff](https://github.com/CodebuffAI/codebuff)** — Free coding agent (browser, desktop, CLI): frontier models funded by ads, no subscription. Site: [freebuff.com](https://freebuff.com/).

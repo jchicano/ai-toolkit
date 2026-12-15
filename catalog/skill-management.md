@@ -1,6 +1,6 @@
 # Skill Management
 
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-12-15
 
 Where to find, assess, and install agent skills and plugins.
 
@@ -17,6 +17,7 @@ Where to find, assess, and install agent skills and plugins.
 - **[Claude Code Templates (aitmpl)](https://github.com/davila7/claude-code-templates)** — Open catalog (~1,900 components: skills, agents, commands, MCPs, hooks, mods, loops) plus a CLI to install/configure Claude Code; also analytics, chat browser, health check. Browse: [aitmpl.com](https://aitmpl.com). Docs: [docs.aitmpl.com](https://docs.aitmpl.com/). Install: `npx claude-code-templates@latest`.
 
 - **[i-have-adhd](https://github.com/ayghri/i-have-adhd)** — Skill/plugin that forces ADHD-friendly agent output: answer first, numbered steps, no fluff. Works across coding agents. See repo `INSTALL.md` / `AGENTS.md`.
+- **[agent-ste](https://github.com/ctotheameron/agent-ste)** — MIT extension that holds a coding agent's prose (docs, comments, commit messages, replies) to ASD-STE100 Simplified Technical English: deterministic hard faults block the write and name the fix, heuristics only warn, and it never rewrites text itself. Runs in Pi and Claude Code, or standalone as the `ste-lint` CLI (pre-commit / CI). Install (Pi): `pi install npm:agent-ste`. Claude Code: `/plugin marketplace add ctotheameron/agent-ste` then `/plugin install ste@ctotheameron`. CLI: `npm install --global agent-ste`.
 
 - **[Agent Skills](https://github.com/addyosmani/agent-skills)** (Addy Osmani) — 25 production-grade engineering skills plus slash commands (`/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`, …) that walk agents through define → plan → build → verify → review → ship. Works with Claude Code, Cursor, Codex, Copilot, Cline, and more. Site: [skills.addy.ie](https://skills.addy.ie). Install: `npx skills add addyosmani/agent-skills`. Claude Code marketplace: `/plugin marketplace add addyosmani/agent-skills` then `/plugin install agent-skills@addy-agent-skills`.
 - **[Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills)** — Curated catalog of OpenClaw skills drawn from [ClawHub](https://clawhub.ai) (the official registry), with spam, duplicates, and known-malicious entries filtered out. Site: [clawskills.sh](https://clawskills.sh/). Install a skill: `openclaw skills install <skill-slug>` (or `npx clawhub install <skill-slug>`).
