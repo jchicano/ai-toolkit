@@ -1,6 +1,6 @@
 # Media & Voice
 
-**Last Updated:** 2026-11-20
+**Last Updated:** 2026-12-16
 
 Screen recording, short-form video, and local voice tools useful for demos and content.
 
@@ -12,3 +12,4 @@ Screen recording, short-form video, and local voice tools useful for demos and c
 - **[Summarize](https://github.com/steipete/summarize)** — CLI and Chrome/Firefox extension that extracts text and summarizes web pages, files, YouTube, podcasts, and other audio/video. Site: [summarize.sh](https://summarize.sh). Install: `brew install summarize` (or `npm install --global @steipete/summarize`). Chrome: [Summarize Side Panel](https://chromewebstore.google.com/detail/summarize/cejgnmmhbbpdmjnfppjdfkocebngehfg).
 - **[Kimu Video Editor](https://github.com/trykimu/videoeditor)** — Open-source, AI-assisted video editor (CapCut/Canva-style): multi-track timeline, realtime preview, a “Vibe” assistant that turns a description into edits, media library, and cloud-synced projects. Site: [trykimu.com](https://trykimu.com). Self-host: `docker compose up -d`.
 - **[NeonClipping](https://github.com/iamajmeena/neonclipping)** — MIT, fully local clipping engine: paste a YouTube/Twitch/Kick link (or MP4) and get captioned 9:16 vertical clips with a title and hook in ~2 min. Audio-first moment detection, YouTube captions or local Whisper, local LLM (Ollama) scoring; learns from your ratings. No account or upload. Site: [iamajmeena.github.io/neonclipping](https://iamajmeena.github.io/neonclipping/) (one-click Windows setup).
+- **[Handy](https://handy.computer)** — Free, open-source (MIT), fully offline speech-to-text desktop app: press a configurable shortcut, speak, and the transcript (Whisper or Parakeet, with Silero voice activity detection) is pasted into any text field. No cloud; Windows, macOS, and Linux. Repo: [cjpais/Handy](https://github.com/cjpais/Handy). Install: `brew install --cask handy` (macOS) or `winget install cjpais.Handy` (Windows).
