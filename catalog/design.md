@@ -1,6 +1,6 @@
 # Frontend & Design Tools
 
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-16
 
 Design systems, UI generators, and design-focused resources for AI agents.
 
@@ -60,6 +60,7 @@ General animation and graphics libraries for the web and programmatic video, use
 - **[Motion Canvas](https://motion-canvas.io/)** — TypeScript library that programs animations with generators, plus an editor with real-time preview. Built for informative vector animations synced to voice-overs. Repo: [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas). Create a project: `npm init @motion-canvas@latest`.
 - **[Manim Community](https://www.manim.community/)** — Community-maintained Python engine for programmatic explanatory math animations, as in 3Blue1Brown videos. Repo: [ManimCommunity/manim](https://github.com/ManimCommunity/manim). Install: `pip install manim` (needs extra system dependencies; see docs).
 - **[Remotion Agent Skills](https://www.remotion.dev/docs/agents/skills)** — Official Agent Skills from Remotion with best practices for building videos in React: project creation, markup, Studio, rendering, maps, captions, upgrades, and docs lookup. For Claude Code, Codex, OpenCode, and other agents. Repo: [remotion-dev/skills](https://github.com/remotion-dev/skills). Install: `npx remotion skills add` (or `npx skills add remotion-dev/skills` if Remotion isn't installed).
+- **[HyperFrames](https://hyperframes.studio)** — HeyGen's open-source AI video editor: describe a video, edit your own footage, or remake a video you love with Claude Code, Codex, other coding agents, or the free Studio app (browser or desktop). Underneath, an HTML/CSS/JS framework that renders deterministic MP4s with headless Chrome and FFmpeg, with no React required. Agent skills teach the production loop (plan, write HTML, animate, preview, render). Repo: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes). Skills: `npx skills add heygen-com/hyperframes` (pick Core Skills). CLI: `npx hyperframes init my-video`, `npx hyperframes preview`, `npx hyperframes render` (needs Node.js 22.19+ and FFmpeg).
 
 ### Animation assets
 - **[Lottie Web](https://lottie.airbnb.tech/)** — Airbnb's player that renders Adobe After Effects animations exported as JSON (Bodymovin) natively on the web, with SVG, canvas, and HTML renderers. Repo: [airbnb/lottie-web](https://github.com/airbnb/lottie-web). Install: `npm install lottie-web`.
