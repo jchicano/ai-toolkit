@@ -1,7 +1,8 @@
 # Security & Pentesting
 
-**Last Updated:** 2026-11-10
+**Last Updated:** 2026-12-18
 
 AI agents for authorized security testing. Only use them against systems you own or have written permission to test.
 
 - **[PentAGI](https://github.com/vxcontrol/pentagi)** — MIT, self-hosted multi-agent system for autonomous penetration testing: describe a target and goal in plain language, and specialized agents plan the work, run 20+ tools (nmap, Metasploit, sqlmap…) in an isolated Docker sandbox, keep memory in PostgreSQL/pgvector, and produce a report. Supports many LLM providers. Site: [pentagi.com](https://pentagi.com/). Install: interactive installer for Linux/macOS/Windows (Docker Compose); see the [Quick Start](https://github.com/vxcontrol/pentagi#quick-start).
+- **[ARTEX](https://github.com/BaaRai/ARTEX)** — AGPL-3.0, self-hosted multi-agent platform for autonomous penetration testing: a planner splits a goal into intents, workers run real tools in Docker sandboxes, and results are written to two linked graphs (an asset graph and a per-task exploration graph). Findings stay tied to the captured request/response from a recording MITM proxy or a browser extension, with verification status, traffic replay and a retester agent; approvals, scope/deny rules and budgets gate autonomous actions. Model-agnostic (Anthropic/OpenAI-compatible endpoints or local Ollama); needs PostgreSQL. Community continuation of the original ARTEX by Autumn-27. Linux, plus Docker Desktop on macOS and Windows; release binaries for Linux, macOS and Windows. Install: `git clone https://github.com/BaaRai/ARTEX.git && cd ARTEX && ./install.sh`, then open http://localhost:8787.
