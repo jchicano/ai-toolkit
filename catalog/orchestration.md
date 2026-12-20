@@ -1,6 +1,6 @@
 # AI Agent Orchestration & Routing
 
-**Last Updated:** 2026-12-18
+**Last Updated:** 2026-12-20
 
 Tools for coordinating, routing, and running AI coding agents.
 
@@ -77,6 +77,7 @@ Tools for coordinating, routing, and running AI coding agents.
 - **[VT Code](https://github.com/vinhnx/VTCode)** — Open-source (MIT/Apache-2.0) local-first coding agent for the terminal and a native macOS desktop app; planning, sandboxed policy, MCP, and hosted or local models. Site: [vinhnx.github.io/VTCode](https://vinhnx.github.io/VTCode/). Install: `curl -fsSL https://raw.githubusercontent.com/vinhnx/VTCode/main/scripts/install.sh | bash` (or `brew install vtcode`).
 - **[TmuxAI](https://tmuxai.dev/)** — Open-source (Apache-2.0, Go) non-intrusive terminal assistant that lives in a tmux pane: reads your other panes (commands, output, errors) like a pair programmer and suggests or runs commands with your approval. Observe, Prepare and Watch modes; models via OpenRouter, Requesty, OpenAI or Azure. Linux/macOS. Repo: [alvinunreal/tmuxai](https://github.com/alvinunreal/tmuxai). Install: `brew install tmuxai` or `curl -fsSL https://get.tmuxai.dev | bash`.
 - **[OpenHands](https://www.openhands.dev/)** — Open-source (MIT) platform for agentic software development; the main repo is now Agent Canvas, a self-hosted developer control center for coding agents and automations. Runs the OpenHands agent or third-party agents (Claude Code, Codex, Gemini CLI, Pi, OpenCode, or any ACP-compatible agent) on local, Docker, remote/VM or OpenHands Cloud backends, with scheduled or webhook-triggered automations for Slack, GitHub, Linear and more; bring your own LLM. Also an OpenHands CLI (terminal UI) and a Python SDK with the Agent Server. Repo: [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands). Install (Agent Canvas; Node.js 24+, `uv`): `npm install -g @openhands/agent-canvas` then `agent-canvas` (UI at http://localhost:8000). CLI: `uv tool install openhands --python 3.12` (or `curl -fsSL https://install.openhands.dev/install.sh | sh`).
+- **[Codex](https://developers.openai.com/codex)** — OpenAI's open-source (Apache-2.0) coding agent that runs locally in your terminal (Rust); sign in with a ChatGPT plan or use an API key. Also extends via plugins and skills (see OpenAI Plugins in [skill-management.md](skill-management.md)). Repo: [openai/codex](https://github.com/openai/codex). Install: `curl -fsSL https://chatgpt.com/codex/install.sh | sh` (or `npm install -g @openai/codex`, or `brew install --cask codex`).
 
 - **[OmniRoute — Free AI Gateway](https://github.com/diegosouzapw/OmniRoute)** — Routes many AI providers through one endpoint. See [gateways.md](gateways.md) for details.
 
