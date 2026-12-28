@@ -1,6 +1,6 @@
 # AI Gateways & Provider Consolidation
 
-**Last Updated:** 2026-12-17
+**Last Updated:** 2026-12-28
 
 Single endpoints that unify access to multiple AI providers.
 
@@ -29,6 +29,10 @@ Flat monthly plans from model vendors and inference providers for coding agents.
 ## Curated lists of free APIs
 
 - **[Awesome Free AI APIs](https://github.com/RitOnchain/awesome-free-ai-apis)** — Hand-verified curated list (~820★) of free AI APIs: 89 providers (32 permanent free tiers, 29 with renewing credits, 28 one-time trials; 82 need no credit card) and 458 free model routes, with a page per provider giving limits, sign-up friction, base URLs, model IDs and curl/Python snippets. Setup guides for Claude Code, Cursor, Codex and OpenCode, failover examples, local runners, and a changelog plus "graveyard" of free tiers that ended. Excludes resellers of closed models. Code MIT, content CC BY 4.0.
+
+## Model metadata
+
+- **[Models.dev](https://models.dev/)** — Open-source (MIT), community-contributed database of AI model specifications, pricing and capabilities across providers (context and output limits, modalities, tool calling, reasoning, open weights), used internally by OpenCode; data is stored as TOML files. Repo: [anomalyco/models.dev](https://github.com/anomalyco/models.dev). API: [models.dev/api.json](https://models.dev/api.json) (per provider; add `?type=all` for every model type), [models.json](https://models.dev/models.json) (provider-agnostic model metadata), [catalog.json](https://models.dev/catalog.json) (both).
 
 ## Local & self-hosted model apps
 
