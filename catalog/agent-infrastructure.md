@@ -1,6 +1,6 @@
 # Agent Infrastructure & Services
 
-**Last Updated:** 2026-11-26
+**Last Updated:** 2026-12-29
 
 Services and local tools that give agents their own identity, channels (email, accounts), app connections, and web access instead of borrowing yours.
 
@@ -11,6 +11,7 @@ Services and local tools that give agents their own identity, channels (email, a
 - **[Executor](https://executor.sh/)** — Your agents' cloud: connect accounts (Gmail, GitHub, Linear, Stripe, Slack, …) or existing MCP servers once and expose them to every agent (Claude Code, Codex, Cursor, ChatGPT, Gemini) through one MCP server, with code mode, skills, storage, schedules, webhooks, durable workflows, and small apps built on top. Runs no AI itself. Cloud (free up to 3 people; Team $15/member/mo), Desktop beta (macOS/Windows/Linux), or self-hosted (free). CLI: `npm i -g executor@beta`.
 - **[Composio](https://composio.dev/)** — Secure access to 2,000+ apps for any AI (ChatGPT/Codex, Claude, Claude Code plugin, Cursor via MCP URL, Grok Bot, Hermes, OpenClaw) with managed OAuth, multiple accounts per app, per-action limits/approvals, and audit log; developer SDKs and Proxy Execute for backend agents. Free Hobby plan (100k tool calls/mo); SOC 2 Type II. Docs: [docs.composio.dev](https://docs.composio.dev).
 - **[Upsy](https://upsy.ai/home)** — Control layer between your AI assistants and your apps: connect Gmail, Calendar, Slack, Notion, etc. once, set per-assistant/per-app permissions (full, read-only, chosen actions, off), full action history, rogue-agent alerts and one-click kill switch; shared signed-in browser, files and memory stored in your own Drive/Dropbox/S3; team channels where agents and people collaborate. Free. Coding agents: `claude mcp add --transport http upsy https://upsy.ai/connect`.
+- **[Local REST API with MCP](https://coddingtonbear.github.io/obsidian-local-rest-api/)** — MIT Obsidian plugin by Adam Coddington that gives scripts, browser extensions and AI agents a secure, authenticated REST API into your vault, plus a built-in MCP server for clients such as Claude Code, Claude Desktop and Cursor. Repo: [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api). Install from Obsidian's community plugins (search "Local REST API").
 
 ## Web access
 

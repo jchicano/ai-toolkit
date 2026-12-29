@@ -1,6 +1,6 @@
 # Frontend & Design Tools
 
-**Last Updated:** 2026-12-20
+**Last Updated:** 2026-12-29
 
 Design systems, UI generators, and design-focused resources for AI agents.
 
@@ -38,6 +38,9 @@ These are installed in the Claude Code harness; see [claude-code/skills.md](../c
 - **[Uiverse Galaxy](https://github.com/uiverse-io/galaxy)** — Large community open-source UI library (CSS or Tailwind); browse and copy free elements. Site: [uiverse.io](https://uiverse.io).
 - **[ForgeUI](https://github.com/AmanShakya0018/forgeui)** — Animation-first React component library (shadcn/ui + Framer Motion) for interactive UI. Site: [forgeui.in](https://forgeui.in).
 - **[affectUI](https://www.affectui.com)** — React 19 component library for AI products (agent runs, tool calls, traces, handoffs, approvals, chat) plus general inputs, menus, charts and motion. Each item is one self-contained `.tsx` file (no Tailwind or animation library); 75 free items, some Pro. MCP server and `llms.txt` for Claude Code, Cursor and Codex. Repo: [flohoeller/affectui](https://github.com/flohoeller/affectui). Example: `npx shadcn@latest add https://www.affectui.com/r/reaction-bar.json`.
+- **[daisyUI](https://daisyui.com/)** — The most popular free, open-source (MIT) component library for Tailwind CSS: semantic class names for buttons, cards, forms and more, with built-in themes. Repo: [saadeghi/daisyui](https://github.com/saadeghi/daisyui). Install: `npm i -D daisyui@latest`, then add `@plugin "daisyui";` to your CSS.
+- **[Bencho](https://bencho.dev/)** — Free, MIT-licensed library of interactive React blocks (toggles, sliders, pickers and other playful controls) plus synthesised interface sounds, with an MCP server for agents. Each block is a folder you copy, or add from its shadcn registry. Repo: [cabralorenzo/bencho](https://github.com/cabralorenzo/bencho). Example: `npx shadcn@latest add https://bencho.dev/r/like.json`.
+- **[OriginKit](https://www.originkit.dev/)** — Free library of animated components for modern websites (interactive elements, image galleries, text effects, backgrounds, buttons), with source for React, Next.js, Vite or Framer and CSS, Tailwind or CSS Modules; fetching source needs a free API key. Also an MCP plugin for assistants.
 
 ## Animation & motion libraries
 General animation and graphics libraries for the web and programmatic video, useful when coding agents build animated frontends, motion graphics, or video.
