@@ -1,6 +1,6 @@
 # Frontend & Design Tools
 
-**Last Updated:** 2026-12-29
+**Last Updated:** 2026-12-30
 
 Design systems, UI generators, and design-focused resources for AI agents.
 
@@ -62,6 +62,7 @@ General animation and graphics libraries for the web and programmatic video, use
 - **[MCP for Blender](https://www.mcp-for-blender.com/)** — GPL-3.0 community MCP server and addon that lets any LLM control Blender 3D (formerly blender-mcp; not affiliated with the Blender Foundation). Repo: [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender). Install: `curl -LsSf https://www.mcp-for-blender.com/install.sh | sh` (Windows: `irm https://www.mcp-for-blender.com/install.ps1 | iex`; with uv: `uvx mcp-for-blender setup`).
 - **[Blender Skills](https://blender-skills.vercel.app)** — MIT pack of 95 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, from blockout to engine export, executed through Blender MCP. Repo: [arjun988/blender-skills](https://github.com/arjun988/blender-skills). Install: `git clone https://github.com/arjun988/blender-skills.git`, then copy `.claude/skills` into your project.
 - **[C++ 3D Styles](https://cpp-3d-styles.petergostev.chatgpt.site/)** — MIT library of 630 animation styles and 16 longer films made by coding agents in C++: each style has a six-second film, a recipe for the look and the C++ that rendered it; point your agent at the repo's `AGENTS.md` to adapt a style to your story. Repo: [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles).
+- **[Open 3D Skills](https://github.com/Moh4696/open-3d-skills)** — MIT pack of nine agent skills for building 3D and animated websites with Claude Code, Codex, Cursor, Gemini CLI and OpenCode: `threejs-scene`, `scroll-film`, `motion-assets`, `alpha-cutout`, `cursor-rig`, `exploded-view`, `render-reel`, `site-check` and `frame-capture`. Install: `npx skills add Moh4696/open-3d-skills`.
 
 ### Tweening
 - **[Shifty](https://jeremyckahn.github.io/shifty/doc/)** — Lightweight, fast tweening engine for TypeScript, meant to be wrapped by higher-level tools: playback control, lifecycle hooks, and Promise/`async` support. Repo: [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty). Install: `npm install shifty`.
