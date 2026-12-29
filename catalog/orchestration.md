@@ -1,6 +1,6 @@
 # AI Agent Orchestration & Routing
 
-**Last Updated:** 2026-12-20
+**Last Updated:** 2026-12-29
 
 Tools for coordinating, routing, and running AI coding agents.
 
@@ -40,6 +40,7 @@ Tools for coordinating, routing, and running AI coding agents.
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — Platform for a team of AI specialists (content, sales, research, recurring work) coordinated in plain English, with a visual workflow builder, marketplace, API, and MCP server. Hosted Platform (paid) or self-host (bring your own model keys). Site: [agpt.co](https://agpt.co). Docs: [agpt.co/docs](https://agpt.co/docs). Self-host: `docker run` the [`significantgravitas/autogpt`](https://hub.docker.com/r/significantgravitas/autogpt) image (see the [single-container guide](https://agpt.co/docs/platform/self-hosting/single-container)).
 - **[AgentRun](https://github.com/Parcha-ai/agentrun)** — Apache-2.0 control plane on top of your existing harness (Claude Code, Codex, OpenCode, or Pi): agents keep notes/skills from each run, execution is durable if the server restarts, with approvals, spend caps, and a console. Site: [agentrun.ai](https://agentrun.ai). Docs: [agentrun.ai/docs](https://agentrun.ai/docs). Install: `npx @parcha/agentrun` (macOS/Linux, Node 24.22.3+).
 - **[Claudexor](https://github.com/razzant/claudexor)** — Local-first control plane for the coding agents you already pay for (Codex, Claude Code, Cursor CLI, OpenCode, Antigravity, Grok Build, or raw APIs): shared threads, inspectable patches, best-of-N races with cross-harness review, and quota-aware credential profiles. No telemetry. Site: [claudexor.ai](https://claudexor.ai/). Install: `npm install -g claudexor` then `claudexor doctor`. macOS app (26+): [releases](https://github.com/razzant/claudexor/releases/latest).
+- **[Infinitary](https://getinfinitary.com/)** — Free, open-source (MIT) desktop AI studio: tell one "first mate" what you want by typing or speaking, and it plans the work and hands each task to a parallel "crewmate" agent working in its own copy. Results and decisions come back as cards with evidence (pictures, recordings, test results); asks before merging by default. Model routing, scheduled automations, memory, custom widgets, and connections to your other computers over a private network. Uses Claude, Codex (ChatGPT), Grok, Copilot, Kimi Code, OpenRouter, Amazon Bedrock or a custom API. macOS (Apple silicon and Intel), Linux, Windows 11 (experimental, unsigned installer), plus an [iPhone and iPad companion](https://apps.apple.com/app/infinitary/id6838484382). Repo: [infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps). Download: [getinfinitary.com/downloads](https://getinfinitary.com/downloads/). Install (macOS): `brew install --cask infinitary-labs/tap/infinitary`.
 
 ## Coding agents (CLI / IDE)
 
