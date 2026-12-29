@@ -1,6 +1,6 @@
 # Skill Management
 
-**Last Updated:** 2026-12-29
+**Last Updated:** 2026-12-30
 
 Where to find, assess, and install agent skills and plugins.
 
@@ -27,6 +27,7 @@ Where to find, assess, and install agent skills and plugins.
 - **[Claude Code Setup](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup)** — Official Anthropic plugin for Claude Code that scans your codebase (read-only) and recommends the top automations that fit it: MCP servers, skills, hooks, subagents and slash commands. Part of [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official). Install in Claude Code: `/plugin install claude-code-setup@claude-plugins-official`.
 - **[Task Observer](https://www.rebelytics.com/task-observer/)** — CC BY 4.0 meta-skill ("One Skill to Rule Them All") that turns corrections, judgement calls and repeated workflows from your sessions into small, evidenced updates to your skills and new skill candidates; nothing changes a skill until you approve it. Repo: [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all). Install: `npx skills add rebelytics/one-skill-to-rule-them-all --skill task-observer` (Claude Code plugin: `/plugin marketplace add rebelytics/one-skill-to-rule-them-all`, then `/plugin install task-observer@one-skill-to-rule-them-all`).
 - **[Day Trader skill](https://github.com/Jakeschincariol/day-trader-skill)** — MIT pack of 11 Claude skills for day trading: scan thousands of charts for setups, track breaking news, time entries and exits, size risk, and replay a setup thousands of times (Time Machine) before risking money. Plain Python reading free public data (Yahoo Finance, SEC EDGAR, House Clerk); paper trading by default and no order goes through without your yes. Install in Claude Code: `/plugin marketplace add Jakeschincariol/day-trader-skill`, then `/plugin install day-trader-skill@day-trader-skill`.
+- **[Replica skill](https://github.com/Jakeschincariol/replica-skill)** — MIT pack of 11 Claude skills that clone any app, clean-room style (features and flows, not its code, logo, copy or content): reverse-engineer the app's screens, flows and data model, plan the stack and database, rebuild the design system and the app, add auth and payments, test it, compare it with the original, turn user complaints into fixes, then brand, launch and deploy it. No signup or API key. Install in Claude Code: `/plugin marketplace add Jakeschincariol/replica-skill`, then `/plugin install replica-skill@replica-skill`.
 
 ## Install notes
 - Install a skill from GitHub: `npx skills add <github-org>/<repo>`
