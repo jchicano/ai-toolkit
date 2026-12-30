@@ -23,6 +23,7 @@ ai-toolkit/
 │   ├── simulation.md
 │   ├── reverse-engineering.md
 │   ├── security.md
+│   ├── osint.md
 │   ├── agent-infrastructure.md
 │   ├── personal-assistants.md
 │   ├── media.md
@@ -56,6 +57,7 @@ ai-toolkit/
 - [Multi-Agent Simulation & Prediction](catalog/simulation.md)
 - [Reverse Engineering & Binary Analysis](catalog/reverse-engineering.md)
 - [Security & Pentesting](catalog/security.md)
+- [OSINT & Internet Discovery](catalog/osint.md)
 - [Agent Infrastructure & Services](catalog/agent-infrastructure.md)
 - [Self-hosted Personal AI Assistants](catalog/personal-assistants.md)
 - [Media & Voice](catalog/media.md)

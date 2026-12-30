@@ -1,0 +1,9 @@
+# OSINT & Internet Discovery
+
+**Last Updated:** 2026-12-30
+
+Tools for open-source intelligence and discovering internet-connected devices. Use them lawfully, to check your own online exposure or with authorization, and respect personal data protection rules such as the GDPR.
+
+- **[Maigret](https://www.maigret.app/)** — MIT command-line tool and Python library that looks up a username across thousands of websites (10,000+ according to the README; the 500 highest-ranked by default), collects public profile information and generates reports; includes a web interface and an optional AI analysis mode that uses an OpenAI-compatible API. No API keys required. Requires Python 3.10+. Repo: [soxoj/maigret](https://github.com/soxoj/maigret). Install: `pip install maigret` or `brew install maigret`; Linux: `sudo snap install maigret`.
+- **[Shodan](https://www.shodan.io/)** — Proprietary hosted search engine for internet-connected devices and services: shows which ports, services and technologies are exposed, and offers network monitoring, a REST API and an official command-line client. Free account with a free API plan; optional one-time Membership ($49) and monthly API subscriptions from $69. Client library and CLI: [achillean/shodan-python](https://github.com/achillean/shodan-python) (MIT). Use it in the browser, or install the CLI (requires an API key): `pip install shodan` or `brew install shodan`.
+- **[Holehe](https://github.com/megadose/holehe)** — GPL-3.0 Python 3 command-line tool and library that checks whether an email address is registered on Twitter, Instagram, Imgur and more than 120 other sites, using login flows and password-recovery functions; useful for auditing the accounts tied to your own email. **Status:** not archived, but the last commit was in September 2024 and the latest PyPI release (1.61) is from July 2022, so some site checks may no longer work. Install: `pip3 install holehe`.
