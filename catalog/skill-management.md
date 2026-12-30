@@ -29,6 +29,10 @@ Where to find, assess, and install agent skills and plugins.
 - **[Day Trader skill](https://github.com/Jakeschincariol/day-trader-skill)** — MIT pack of 11 Claude skills for day trading: scan thousands of charts for setups, track breaking news, time entries and exits, size risk, and replay a setup thousands of times (Time Machine) before risking money. Plain Python reading free public data (Yahoo Finance, SEC EDGAR, House Clerk); paper trading by default and no order goes through without your yes. Install in Claude Code: `/plugin marketplace add Jakeschincariol/day-trader-skill`, then `/plugin install day-trader-skill@day-trader-skill`.
 - **[Replica skill](https://github.com/Jakeschincariol/replica-skill)** — MIT pack of 11 Claude skills that clone any app, clean-room style (features and flows, not its code, logo, copy or content): reverse-engineer the app's screens, flows and data model, plan the stack and database, rebuild the design system and the app, add auth and payments, test it, compare it with the original, turn user complaints into fixes, then brand, launch and deploy it. No signup or API key. Install in Claude Code: `/plugin marketplace add Jakeschincariol/replica-skill`, then `/plugin install replica-skill@replica-skill`.
 
+## Prompt libraries
+
+- **[prompts.chat](https://prompts.chat/)** — Community library of AI prompts (formerly Awesome ChatGPT Prompts) for ChatGPT, Claude, Gemini, Llama, Mistral and other models; it also lists agent skills, bots and bot teams, and includes a free interactive book on prompting. Can be self-hosted as a private library. Source code is MIT; the prompts and data are public domain (CC0 1.0). Repo: [f/prompts.chat](https://github.com/f/prompts.chat). Browse in the terminal: `npx prompts.chat`. Claude Code plugin: `/plugin marketplace add f/prompts.chat`, then `/plugin install prompts.chat@prompts.chat`. MCP: remote server at `https://prompts.chat/api/mcp` (saving requires an API key). Self-host: `npx prompts.chat new my-prompt-library`.
+
 ## Install notes
 - Install a skill from GitHub: `npx skills add <github-org>/<repo>`
 - List installed skills: `ls -1 .agents/skills/`
