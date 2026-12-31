@@ -1,10 +1,11 @@
 # Agent Infrastructure & Services
 
-**Last Updated:** 2026-12-30
+**Last Updated:** 2026-12-31
 
 Services and local tools that give agents their own identity, channels (email, accounts), app connections, and web access instead of borrowing yours.
 
 - **[AgentMail](https://www.agentmail.to/)** — Email inboxes built for AI agents: each agent gets its own real address to send, receive, reply in threads, and receive sign-up verification codes, with its own sending reputation separate from your personal Gmail. API + SDKs (Python, Node, Go), MCP server, CLI, and skills; free tier. Available as an official plugin in Grok Bot (OAuth, 24 email tools). Site: [agentmail.to](https://www.agentmail.to/). Docs: [docs.agentmail.to](https://docs.agentmail.to). MCP: [agentmail-to/agentmail-mcp](https://github.com/agentmail-to/agentmail-mcp).
+- **[Wazend](https://wazend.net/en)** — WhatsApp API and remote MCP server: link your own personal or business number by QR (as a linked device, not Meta's official Cloud API) and let Claude, ChatGPT, Claude Code, Codex or Cursor read chats, reply, send text, files and voice notes, and manage numbers, asking you to confirm before sending or deleting. REST API with webhooks, plus n8n and Make integrations. **Paid, closed source:** from US$15/month per number with unlimited messages; free trial instance without a card. Unofficial WhatsApp access, so bulk or unsolicited messaging can get the number banned. Agent setup: [wazend.net/en/agents](https://wazend.net/en/agents). Claude Code: `claude mcp add --transport http wazend https://app-api.wazend.net/mcp` (then `/mcp` to sign in via OAuth).
 
 ## App connectors & MCP gateways
 
