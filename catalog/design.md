@@ -1,6 +1,6 @@
 # Frontend & Design Tools
 
-**Last Updated:** 2026-12-30
+**Last Updated:** 2026-12-31
 
 Design systems, UI generators, and design-focused resources for AI agents.
 
@@ -14,6 +14,8 @@ Design systems, UI generators, and design-focused resources for AI agents.
 - **[Herofold](https://herofold.dev/)** — 212 live landing pages plus blocks and motion components, each with its prompt, `DESIGN.md`, and code. Free and Pro tiers.
 - **[Design Hub](https://dsgnhub.org/prompts/)** — Gallery of 631 animated sections and full pages; hover to preview, then open the prompt for Lovable, Cursor, Bolt, or Claude. Free and Pro prompts (Pro via MotionSites).
 - **[Ping](https://ping.design/)** — 36 hand-picked real websites (Linear, Stripe, Vercel, …), each with a style prompt, hex palette, fonts with free alternatives, downloadable `DESIGN.md`, and CSS variables. Free.
+- **[Mobbin MCP](https://mobbin.com/mcp)** — Official Mobbin MCP server that gives AI agents access to more than 600,000 real product screens as design references. **Paid:** available on Pro and Team plans; sign-in required. Use the official plugin or connector, or connect to the hosted server at `https://api.mobbin.com/mcp`. Repo: [mobbin/mobbin-mcp-server](https://github.com/mobbin/mobbin-mcp-server).
+- **[The Prompts Factory](https://thepromptsfactory.com/)** — Library of creative website, animation and transition prompts with interactive previews: browse designs, save favorites and copy detailed prompts to adapt. Browsing needs no account; copying prompts requires signing in and uses a copy allowance tied to a plan.
 
 ## Design systems (DESIGN.md)
 - **[DESIGN.md (Google Labs)](https://github.com/google-labs-code/design.md)** — Format spec for describing a visual identity to coding agents (tokens + rationale). Lint/diff CLI: `npx @google/design.md lint DESIGN.md`. Spec: [stitch.withgoogle.com/docs/design-md/specification](https://stitch.withgoogle.com/docs/design-md/specification).
@@ -41,6 +43,8 @@ These are installed in the Claude Code harness; see [claude-code/skills.md](../c
 - **[daisyUI](https://daisyui.com/)** — The most popular free, open-source (MIT) component library for Tailwind CSS: semantic class names for buttons, cards, forms and more, with built-in themes. Repo: [saadeghi/daisyui](https://github.com/saadeghi/daisyui). Install: `npm i -D daisyui@latest`, then add `@plugin "daisyui";` to your CSS.
 - **[Bencho](https://bencho.dev/)** — Free, MIT-licensed library of interactive React blocks (toggles, sliders, pickers and other playful controls) plus synthesised interface sounds, with an MCP server for agents. Each block is a folder you copy, or add from its shadcn registry. Repo: [cabralorenzo/bencho](https://github.com/cabralorenzo/bencho). Example: `npx shadcn@latest add https://bencho.dev/r/like.json`.
 - **[OriginKit](https://www.originkit.dev/)** — Free library of animated components for modern websites (interactive elements, image galleries, text effects, backgrounds, buttons), with source for React, Next.js, Vite or Framer and CSS, Tailwind or CSS Modules; fetching source needs a free API key. Also an MCP plugin for assistants.
+- **[BoardUI](https://www.boardui.com)** — React design system for dashboards and agentic interfaces: components are copied into your project as source; free components are MIT, while Pro components and templates are separate. Includes an MCP server and a skill for coding agents. Repo: [BoardUI/boardui](https://github.com/BoardUI/boardui). Install the skill: `npx skills add BoardUI/boardui`.
+- **[Skiper UI](https://skiper-ui.com/)** — Collection of distinctive components by Gxuri for shadcn/ui and Next.js, including animated components, with free and Pro components. Install through the shadcn CLI.
 
 ## Animation & motion libraries
 General animation and graphics libraries for the web and programmatic video, useful when coding agents build animated frontends, motion graphics, or video.
