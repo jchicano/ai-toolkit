@@ -49,6 +49,11 @@ Tools for coordinating, routing, and running AI coding agents.
 - **[Greptile](https://www.greptile.com/)** — Proprietary AI code review service that reviews, tests and checks every pull request for security issues, using the code, tickets, docs and team rules as context. Works with GitHub, GitLab and Bitbucket. **Paid:** starts with free trial credits; free for qualified non-commercial open-source projects.
 - **[Linear](https://linear.app/)** — Proprietary platform for planning, building and reviewing software, with issues, projects and documents. Linear Agent summarizes projects, triages work and includes a cloud coding agent that writes reviewable changes. Free plan and paid per-user plans. macOS 13+ Homebrew: `brew install --cask linear`.
 
+## Visual builders for agents and workflows
+
+- **[Langflow](https://www.langflow.org/)** — MIT platform for visually building AI agents, retrieval (RAG) and multi-agent workflows, connecting models, vector databases and tools; flows can be customized in Python and exposed as APIs or MCP servers. Desktop app for Windows and macOS; requires Python 3.11–3.14 when installed as a package. Set a secure `LANGFLOW_SUPERUSER_PASSWORD` before starting. Repo: [langflow-ai/langflow](https://github.com/langflow-ai/langflow). Install: `uv pip install langflow -U`, then `uv run langflow run`.
+- **[Dify](https://dify.ai/)** — Visual platform by LangGenius for building AI agents, workflows, chat apps and RAG over your own knowledge, with model, tool and MCP integrations; publish as a web app or API. Licensed under Apache-2.0. Self-hosted Community Edition is free; Dify Cloud and Dify Enterprise are separate offerings. Self-hosting needs at least 2 CPU cores and 4 GiB of RAM, plus Docker Compose v2.35.0+. Repo: [langgenius/dify](https://github.com/langgenius/dify). Install guide: [Dify Docker setup](https://github.com/langgenius/dify#self-host-with-docker-compose); after configuring `docker/.env`, run `docker compose up -d` in the `docker` directory.
+
 ## Coding agents (CLI / IDE)
 
 - **[Cline](https://github.com/cline/cline)** — Autonomous coding agent as IDE extension, desktop app, CLI (`npm i -g cline`), or SDK. Site: [cline.bot](https://cline.bot). Docs: [docs.cline.bot](https://docs.cline.bot).
