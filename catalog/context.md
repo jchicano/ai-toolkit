@@ -1,10 +1,10 @@
 # Context & Codebase Packing
 
-**Last Updated:** 2026-12-16
+**Last Updated:** 2026-12-31
 
 Tools that pack repositories or projects into AI-friendly context for LLMs.
 
-- **[Repomix](https://repomix.com/)** — Packs an entire repository into a single AI-friendly file for Claude, ChatGPT, Gemini, and other LLMs. Source: [yamadashy/repomix](https://github.com/yamadashy/repomix).
+- **[Repomix](https://repomix.com/)** — Packs an entire repository into a single AI-friendly file for Claude, ChatGPT, Gemini, and other LLMs. Source: [yamadashy/repomix](https://github.com/yamadashy/repomix) (MIT). Run: `npx repomix@latest` or install with `brew install repomix`.
 - **[Context Mode](https://github.com/mksglu/context-mode)** — Context-window optimization for coding agents: sandboxes tool output (~98% reduction claimed), persists session memory, and enforces routing across many platforms via MCP + hooks.
 - **[Headroom](https://www.headroomlabs.ai/)** — Context compression layer for AI agents (Apache-2.0): compresses tool outputs, logs, files, RAG chunks and conversation history locally before they reach the LLM. Runs as a Python library, an OpenAI-compatible proxy, an MCP server, or an agent wrapper for Claude Code, Codex, OpenCode and others. Repo: [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom). Install: `uv tool install --python 3.13 "headroom-ai[all]"` or `pip install "headroom-ai[all]"`.
 - **[claude-mem](https://github.com/thedotmack/claude-mem)** — Persistent cross-session memory for coding agents: captures session work, compresses it with AI, and reinjects relevant context later. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode, and more. Site: [claude-mem.ai](https://claude-mem.ai). See also [claude-code/plugins.md](../claude-code/plugins.md).
