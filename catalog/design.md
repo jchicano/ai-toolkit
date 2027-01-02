@@ -1,6 +1,6 @@
 # Frontend & Design Tools
 
-**Last Updated:** 2026-12-31
+**Last Updated:** 2027-01-02
 
 Design systems, UI generators, and design-focused resources for AI agents.
 
@@ -16,6 +16,7 @@ Design systems, UI generators, and design-focused resources for AI agents.
 - **[Ping](https://ping.design/)** — 36 hand-picked real websites (Linear, Stripe, Vercel, …), each with a style prompt, hex palette, fonts with free alternatives, downloadable `DESIGN.md`, and CSS variables. Free.
 - **[Mobbin MCP](https://mobbin.com/mcp)** — Official Mobbin MCP server that gives AI agents access to more than 600,000 real product screens as design references. **Paid:** available on Pro and Team plans; sign-in required. Use the official plugin or connector, or connect to the hosted server at `https://api.mobbin.com/mcp`. Repo: [mobbin/mobbin-mcp-server](https://github.com/mobbin/mobbin-mcp-server).
 - **[The Prompts Factory](https://thepromptsfactory.com/)** — Library of creative website, animation and transition prompts with interactive previews: browse designs, save favorites and copy detailed prompts to adapt. Browsing needs no account; copying prompts requires signing in and uses a copy allowance tied to a plan.
+- **[OpenUI (Thesys)](https://www.openui.com/)** — MIT full-stack Generative UI framework by Thesys: an LLM outputs the compact OpenUI Lang format, which progressively renders charts, tables and forms from components you define. Official runtimes for React, Vue, Svelte, Angular, SwiftUI and Jetpack Compose, plus adapters for Slack, Discord, Microsoft Teams and other chat platforms. The project claims up to 67% fewer tokens than equivalent JSON. Requires an LLM to generate interfaces; hosted observability through Thesys is optional. Distinct from the similarly named 21ar/open-ui design reference collection. Repo: [thesysdev/openui](https://github.com/thesysdev/openui). Create an app: `npx @openuidev/cli@latest create --name genui-chat-app`. React: `npm install @openuidev/react-lang @openuidev/react-ui`.
 
 ## Design systems (DESIGN.md)
 - **[DESIGN.md (Google Labs)](https://github.com/google-labs-code/design.md)** — Format spec for describing a visual identity to coding agents (tokens + rationale). Lint/diff CLI: `npx @google/design.md lint DESIGN.md`. Spec: [stitch.withgoogle.com/docs/design-md/specification](https://stitch.withgoogle.com/docs/design-md/specification).
